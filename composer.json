@@ -1,0 +1,50 @@
+{
+  "name": "tarostarot/craft-taros-tarot",
+  "description": "Offline 78-card Rider-Waite-Smith daily tarot card & three-card spread Twig widget and lookup functions for Craft CMS.",
+  "type": "craft-plugin",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://tarostarot.com/",
+  "keywords": [
+    "craft",
+    "cms",
+    "craftcms",
+    "craft-plugin",
+    "tarot",
+    "daily tarot",
+    "twig",
+    "widget",
+    "rider-waite-smith"
+  ],
+  "authors": [
+    {
+      "name": "Taro Schenker",
+      "email": "contact@tarostarot.com",
+      "homepage": "https://tarostarot.com/"
+    }
+  ],
+  "support": {
+    "email": "contact@tarostarot.com",
+    "docs": "https://tarostarot.com/developers",
+    "source": "https://github.com/TaroSchenker/craft-taros-tarot",
+    "issues": "https://github.com/TaroSchenker/craft-taros-tarot/issues"
+  },
+  "require": {
+    "php": ">=8.0.2",
+    "craftcms/cms": "^4.0.0|^5.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "tarostarot\\tarotdailycard\\": "src/"
+    }
+  },
+  "extra": {
+    "name": "Taro's Tarot Daily Card",
+    "handle": "taros-tarot-daily-card",
+    "developer": "Taro's Tarot",
+    "developerUrl": "https://tarostarot.com/",
+    "documentationUrl": "https://tarostarot.com/developers",
+    "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-taros-tarot/main/CHANGELOG.md",
+    "class": "tarostarot\\tarotdailycard\\Plugin"
+  }
+}
